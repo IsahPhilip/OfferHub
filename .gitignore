@@ -1,0 +1,5 @@
+# Secrets & Config
+.env
+.env
+config/config.php
+*.env

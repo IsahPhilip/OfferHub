@@ -1,0 +1,40 @@
+[20-Apr-2025 13:12:47 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'createdAt' in 'field list' in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php:92
+Stack trace:
+#0 C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php(92): mysqli_prepare(Object(mysqli), 'INSERT INTO car...')
+#1 {main}
+  thrown in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php on line 92
+[20-Apr-2025 13:12:52 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'createdAt' in 'field list' in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php:92
+Stack trace:
+#0 C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php(92): mysqli_prepare(Object(mysqli), 'INSERT INTO car...')
+#1 {main}
+  thrown in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php on line 92
+[20-Apr-2025 13:12:56 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'createdAt' in 'field list' in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php:92
+Stack trace:
+#0 C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php(92): mysqli_prepare(Object(mysqli), 'INSERT INTO car...')
+#1 {main}
+  thrown in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php on line 92
+[20-Apr-2025 13:13:02 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'createdAt' in 'field list' in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php:92
+Stack trace:
+#0 C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php(92): mysqli_prepare(Object(mysqli), 'INSERT INTO car...')
+#1 {main}
+  thrown in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php on line 92
+[20-Apr-2025 13:13:04 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'createdAt' in 'field list' in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php:92
+Stack trace:
+#0 C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php(92): mysqli_prepare(Object(mysqli), 'INSERT INTO car...')
+#1 {main}
+  thrown in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php on line 92
+[20-Apr-2025 13:13:07 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'createdAt' in 'field list' in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php:92
+Stack trace:
+#0 C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php(92): mysqli_prepare(Object(mysqli), 'INSERT INTO car...')
+#1 {main}
+  thrown in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php on line 92
+[20-Apr-2025 13:13:10 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'createdAt' in 'field list' in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php:92
+Stack trace:
+#0 C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php(92): mysqli_prepare(Object(mysqli), 'INSERT INTO car...')
+#1 {main}
+  thrown in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php on line 92
+[20-Apr-2025 13:13:14 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'createdAt' in 'field list' in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php:92
+Stack trace:
+#0 C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php(92): mysqli_prepare(Object(mysqli), 'INSERT INTO car...')
+#1 {main}
+  thrown in C:\xampp\htdocs\codes\OfferHub\public\pages\add_to_cart.php on line 92

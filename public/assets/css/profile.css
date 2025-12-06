@@ -1,0 +1,631 @@
+:root{
+    --orange:#FF7811;
+    --blue: #13628e;
+    --red: #c72513;
+    --w1:#FAFAFA;
+    --w2:#ececec;
+    --w3:#7a7a7a;
+    --w4:#2e2e2e;
+}
+.profile-nav{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.profile-nav button{
+    padding: .5rem 1rem;
+    background: transparent;
+    color: var(--w3);
+    font-weight: 600;
+    cursor: pointer;
+}
+.profile-nav button.active-nav{
+    color: var(--orange);
+    border-bottom: 1px solid var(--orange);
+}
+.main-title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+.main-title p{
+    color: var(--w3);
+    font-size: 14px;
+    font-weight: 500;
+}
+.user-profile-picture{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 10rem;
+    gap: 2rem;
+    border: 1px solid var(--w2);
+    padding-left: 3rem;
+    border-radius: 1rem;
+}
+.user-profile-picture .profile-picture{
+    width: 6rem;
+    height: 6rem;
+    border-radius: 50%;
+    border: 2px solid var(--orange);
+    overflow: hidden;
+}
+.user-profile-picture .profile-picture img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.user-profile-picture .profile-picture-action{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.user-profile-picture .profile-picture-action button{
+    padding: .5rem 1rem;
+    border-radius: .5rem;
+    font-size: 12px;
+    cursor: pointer;
+}
+.user-profile-picture .profile-picture-action .upload-picture{
+    color: var(--w1);
+    background: var(--orange);
+}
+.user-profile-picture .profile-picture-action .upload-picture:hover{
+    background-color: #e55b00;
+}
+.user-profile-picture .profile-picture-action .remove-profile-picture{
+    background: var(--w2);
+    color: var(--w3);
+    font-weight: 600;
+}
+.user-profile-picture .profile-picture-action .remove-profile-picture:hover{
+    background-color: #dfdfdf;
+}
+.section{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    padding: 2rem;
+    margin-top: 2rem;
+    border-radius: 1rem;
+    border: 1px solid var(--w2);
+}
+.section .section-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.section .section-header button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    width: 5rem;
+    height: 3rem;
+    font-size: 13px;
+    border-radius: .5rem;
+    border: 1px solid var(--w2);
+    background: #f8f8f8;
+    cursor: pointer;
+}
+.section .section-header button:active{
+    background: #dfdfdf;
+}
+.section .section-header button i{
+    font-size: 17px;
+}
+.section .content {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.section .content .input-group{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin-bottom: 1rem;
+}
+
+.section .content .input-group label {
+    font-weight: 500;
+}
+.section .content .input-group input{
+    width: 80%;
+    height: 2.5rem;
+    color: #000;
+    background: transparent;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.input-group input:disabled {
+    background-color: #f5f5f5;
+    border-color: #ddd;
+    cursor: not-allowed;
+}
+.input-group input.editing {
+    border: 1px solid var(--orange);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+.section .content .billing-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.section .content .billing-checkbox input[type="checkbox"] {
+    width: 1rem;
+    height: 1rem;
+    cursor: pointer;
+    accent-color: var(--orange);
+}
+
+.section .content .billing-checkbox label {
+    font-weight: 500;
+    color: var(--w3);
+}
+.container .button-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.button-row button {
+    width: 8rem;
+    height: 2.5rem;
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+.button-row button:nth-child(1){
+    background: var(--orange);
+    color: var(--w1);
+}
+.button-row button:nth-child(1):hover{
+    background-color: #e55b00;
+}
+.button-row button:nth-child(2){
+    background: #f8f8f8;
+    border: 1px solid var(--w2);
+    color: var(--w3);
+    font-weight: 600;
+}
+.button-row button:nth-child(1):hover{
+    background-color: #e55b00;
+}
+
+/*------Payment Method------*/
+.payment-methods{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    padding: 2rem;
+    margin-top: 2rem;
+    border-radius: 1rem;
+    border: 1px solid var(--w2);
+}
+.payment-methods .payment-method {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+.payment-methods .payment-method:last-child {
+    border-bottom: none;
+}
+.payment-methods .payment-method .payment-info{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.payment-methods .payment-method .payment-info .payment-info-img {
+    display: flex;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    background: #f0f0f0;
+    border-radius: 50% ;
+}
+.payment-methods .payment-method .payment-info .payment-info-img img{
+    display: flex;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+.payment-methods .payment-method .payment-info .payment-info-text p{
+    font-size: 15px;
+}
+.payment-methods .payment-method .payment-info .payment-info-text input{
+    background: transparent;
+}
+.payment-methods .payment-method .actions{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.payment-methods .payment-method .actions button {
+    width: 8rem;
+    height: 2.5rem;
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+.payment-methods .payment-method .actions button:nth-child(1){
+    background: #f8f8f8;
+    border: 1px solid var(--w2);
+    color: var(--w3);
+    font-weight: 600;
+}
+.payment-methods .payment-method .actions button:nth-child(2){
+    background: var(--red);
+    color: var(--w1);
+}
+.payment-methods .payment-method .actions button:nth-child(1):hover{
+    background-color: #e4e4e4;
+}
+.payment-methods .payment-method .actions button:nth-child(2):hover{
+    background: #c72513d5;
+}
+.add-payment-method{
+    text-align: start;
+    margin-top: 2rem;
+}
+.add-payment-method button {
+    padding: 10px 20px;
+    border: none;
+    background-color: var(--orange);
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.payment-methods .add-payment-method button:hover {
+    background-color: #e55b00;
+}
+.payment-method-modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.payment-method-modal .modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.payment-method-modal .modal-content h3 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+.payment-method-modal .modal-content p{
+    font-size: 13px;
+}
+.payment-method-modal .modal-content .input-group {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    width: 100%;
+    height: 3rem;
+    margin: 15px 0;
+    border: 1px solid var(--w3);
+    border-radius: 5px;
+    padding-left: .5rem;
+}
+.payment-method-modal .modal-content .input-group input{
+    flex: 1;
+    border-radius: 5px;
+    height: 100%;
+    border: none;
+    outline: none;
+}
+.payment-method-modal .modal-content .input-group input:focus {
+    border: none;
+    outline: none;
+}
+.payment-method-modal .modal-content .input-group:focus-within {
+    border: 1px solid var(--orange);
+}
+.payment-method-modal .modal-content .modal-action {
+    display: flex;
+    justify-content: space-between;
+}
+.payment-method-modal .modal-content .modal-action button {
+    width: 8rem;
+    height: 2.5rem;
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+.payment-method-modal .modal-content .modal-action button:nth-child(1){
+    background: var(--orange);
+    color: var(--w1);
+}
+.payment-method-modal .modal-content .modal-action button:nth-child(2){
+    background: #e4e4e4;
+    color: var(--w3);
+    font-weight: 600;
+}
+/*-------------------------*/
+
+/*---------Security--------*/
+.security-options{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    padding: 2rem;
+    margin-top: 2rem;
+    border-radius: 1rem;
+    border: 1px solid var(--w2);
+}
+.security-options .security-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+.security-options .security-item:last-child {
+    border-bottom: none;
+}
+.security-options .security-item h3 {
+    font-size: 18px;
+    margin: 0;
+}
+.security-options .security-item p{
+    font-size: 14px;
+    color: #888;
+    margin: 5px 0 0;
+}
+.security-options .security-item .actions button {
+    width: 8rem;
+    height: 2.5rem;
+    border: none;
+    background-color: #ff6600;
+    color: #fff;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+.security-options .security-item .actions button:hover {
+    background-color: #e55b00;
+}
+.form-modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.form-modal .modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.form-modal .modal-content h3 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+.form-modal .modal-content p{
+    font-size: 13px;
+}
+.form-modal .input-group {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    width: 100%;
+    height: 3rem;
+    margin: 15px 0;
+    border: 1px solid var(--w3);
+    border-radius: 5px;
+    padding-left: .5rem;
+}
+.form-modal .question-group{
+    margin-top: 1rem;
+}
+.form-modal .question-group label{
+    font-size: 15px;
+    font-weight: 600;
+}
+.form-modal .question-group select{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+.form-modal .input-group input{
+    flex: 1;
+    border-radius: 5px;
+    height: 100%;
+    border: none;
+    outline: none;
+}
+.form-modal.input-group input:focus {
+    border: none;
+    outline: none;
+}
+.form-modal .input-group:focus-within {
+    border: 1px solid var(--orange);
+}
+.form-modal .modal-content .modal-action {
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-modal .modal-content .modal-action button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.form-modal .modal-content .modal-action button {
+    width: 8rem;
+    height: 2.5rem;
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+.form-modal .modal-content .modal-action button:nth-child(1){
+    background: var(--orange);
+    color: var(--w1);
+}
+.form-modal .modal-content .modal-action button:nth-child(2){
+    background: #e4e4e4;
+    color: var(--w3);
+    font-weight: 600;
+}
+
+/*-------------------------*/
+
+/*-------Notification-------*/
+.notification-options {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    padding: 2rem;
+    margin-top: 2rem;
+    border-radius: 1rem;
+    border: 1px solid var(--w2);
+}
+.notification-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+.notification-item:last-child {
+    border-bottom: none;
+}
+.notification-item h3 {
+    font-size: 18px;
+    margin: 0;
+}
+.notification-item p {
+    font-size: 14px;
+    color: #888;
+    margin: 5px 0 0;
+}
+/*-------------------------*/
+
+/*------Delete Account------*/
+.delete-account-section .delete-account-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.delete-account-section .main-content .delete-account-options .delete-account-item .delete-account-text h3 {
+    margin: 0;
+    font-size: 1.2em;
+}
+
+.delete-account-section .main-content .delete-account-options .delete-account-item .delete-account-text p {
+    margin: 5px 0 0;
+    color: #666;
+}
+.delete-account-section .main-content .delete-account-options .delete-account-item .actions .delete-account-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.delete-account-section .main-content .delete-account-options .delete-account-item .actions .delete-account-btn:hover {
+    background-color: #c0392b;
+}
+.delete-account-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+.delete-account-modal .modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.delete-account-modal .modal-content h3 {
+    margin-top: 0;
+    font-size: 1.4em;
+}
+.delete-account-modal .modal-content p {
+    margin: 10px 0;
+    color: #333;
+}
+.delete-account-modal .deleteAccountForm .input-group {
+    margin-bottom: 15px;
+}
+.delete-account-modal .deleteAccountForm .input-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+}
+.delete-account-modal .deleteAccountForm .modal-action {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.delete-account-modal .deleteAccountForm .modal-action .confirm-delete {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.delete-account-modal .deleteAccountForm .modal-action .confirm-delete:hover {
+    background-color: #c0392b;
+}
+.delete-account-modal .deleteAccountForm .modal-action .cancel-delete {
+    background-color: #ccc;
+    color: #333;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.delete-account-modal .deleteAccountForm .modal-action .cancel-delete:hover {
+    background-color: #bbb;
+}
+/*-------------------------*/

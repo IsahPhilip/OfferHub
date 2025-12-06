@@ -1,0 +1,151 @@
+:root{
+    --orange:#FF7811;
+    --blue: #13628e;
+    --red: #c72513;
+    --w1:#FAFAFA;
+    --w2:#ececec;
+    --w3:#7a7a7a;
+    --w4:#2e2e2e;
+}
+.disable-notifs{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.disabled-link {
+    color: #888;
+    cursor: not-allowed;
+    text-decoration: none;
+}
+.container-header .filters{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.container-header .filters .filter-buttons{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.container-header .filters .filter-buttons .filter{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .3rem;
+    padding: 8px 16px;
+    border: 1px solid var(--w2);
+    border-radius: 5px;
+    color: var(--w3);
+    font-weight: 600;
+    background-color: transparent;
+    cursor: pointer;
+}
+.container-header .filters .filter-buttons .filter.active{
+    background-color: var(--orange);
+    color: #fff;
+}
+.container-header .filters .filter-buttons .filter .filled-filter{
+    width: .3rem;
+    height: .3rem;
+    border-radius: 50%;
+    background: var(--orange);
+}
+.container-header .filters .filter-buttons .filter .empty-filter{
+    width: .3rem;
+    height: .3rem;
+    border-radius: 50%;
+    background: var(--w3);
+}
+.container-header .filters .mark-notification .mark-read{
+    color: var(--w4);
+    font-weight: 600;
+    padding: 2px 4px;
+    cursor: pointer;
+    background: transparent;
+}
+.notification-container .all-section{
+    margin-top: 1rem;
+}
+.notification-container .all-section h4{
+    color: var(--w3);
+    margin: 2rem 0;
+}
+.notification-container .all-section .notification-item{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 5rem;
+    font-size: 14px;
+    color: var(--w3);
+    padding: 0 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--w2);
+    margin-bottom: 1rem;
+}
+.notification-container .all-section .notification-item .notification-info{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 50%;
+}
+.notification-container .all-section .notification-item .notification-info .notification-icon{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.notification-container .all-section .notification-item .notification-info .notification-icon .unread-identify{
+    width: .5rem;
+    height: .5rem;
+    border-radius: 50%;
+    background: var(--orange);
+}
+.notification-container .all-section .notification-item .notification-info .notification-icon .unread-identify.read {
+    background-color: transparent;
+}
+.notification-container .all-section .notification-item .notification-info .notification-icon .icon-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background: #f0f0f0;
+    overflow: hidden;
+}
+.notification-container .all-section .notification-item .notification-info .notification-icon img{
+    width: 60%;
+    height: 60%;
+}
+.notification-container .all-section .notification-item .notification-info .notification-text .title{
+    color: var(--w4);
+    font-weight: 600;
+}
+.notification-container .all-section .notification-item .notification-timer{
+    text-align: center;
+    width: 23%;
+}
+.notification-container .all-section .notification-item .view-notification{
+    text-align: center;
+    width: 22%;
+}
+.notification-container .all-section .notification-item .view-notification a{
+    color: var(--orange);
+    font-weight: 600;
+    font-size: 14px;
+}
+.notification-container .all-section .notification-item .delete-notification{
+    text-align: right;
+    width: 5%;
+}
+.notification-container .all-section .notification-item .delete-notification .btn-delete{
+    width: 3rem;
+    height: 3rem;
+    font-size: 22px;
+    color: var(--w3);
+    border-radius: 50%;
+    background: #f0f0f0; 
+    cursor: pointer;
+}
+.notification-container .all-section .notification-item .delete-notification .btn-delete:hover{
+    background: #dadada;
+}
